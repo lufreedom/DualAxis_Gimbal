@@ -1,0 +1,41 @@
+# Keil MDK build outputs
+Output/
+Listings/
+*.o
+*.d
+*.crf
+*.lst
+*.map
+*.axf
+*.hex
+*.bin
+*.lnp
+*.htm
+*.dep
+*.build_log.htm
+*.sct
+*.iex
+
+# Keil generated / user-specific files
+Project/DebugConfig/
+Project/EventRecorderStub.scvd
+Project/*.uvguix.*
+Project/*.uvoptx
+Project/JLinkLog.txt
+Project/JLinkSettings.ini
+*.uvguix.*
+*.uvoptx.bak
+*.bak
+*.scvd
+
+# IDE / editor
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*~
+
+# Misc
+*.log
+Thumbs.db
+.DS_Store
